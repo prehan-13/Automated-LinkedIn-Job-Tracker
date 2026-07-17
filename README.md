@@ -153,12 +153,12 @@ Automated-LinkedIn-Job-Tracker/
 
 ---
 
-# 📷 Workflow
+## 📷 Workflow
 
 The complete automation workflow implemented in n8n.
 
 <p align="center">
-<img src="images/workflow.png" width="100%">
+  <img src="./images/workflow.png" alt="Workflow Architecture" width="100%">
 </p>
 
 ---
